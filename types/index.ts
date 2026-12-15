@@ -72,13 +72,19 @@ export interface ScoreBreakdown {
 
 export interface RankedPost extends ContentPost {
   rank: number;
+  previousRank?: number;
+  popularityRank?: number;
   score: ScoreBreakdown;
 }
 
 export interface FeedResponse {
   user: UserProfile;
+  users?: UserProfile[];
   feed: RankedPost[];
   activeTrends: TopicTrend[];
+  affinities?: Record<string, number>;
+  recentInteractions?: Interaction[];
   geminiSummary?: string;
+  storageMode?: "azure-sql" | "memory-fallback";
   generatedAt: string;
 }

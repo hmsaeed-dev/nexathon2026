@@ -1,1 +1,191 @@
 @import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --ground-neutral: #f5f4f6;
+  --ground-warm: #faf6f5;
+  --ground-cool: #eef3ef;
+  --ink: #16181a;
+  --ink-muted: #4a4d52;
+  --hairline: #c9c7c4;
+  --seal: #dcddf3;
+}
+
+@theme inline {
+  --font-sans: var(--font-grotesque), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  background-color: var(--ground-neutral);
+  color: var(--ink);
+  scrollbar-color: #9e9c98 #f5f4f6;
+}
+
+body {
+  background-color: var(--ground-neutral);
+  color: var(--ink);
+  accent-color: var(--ink);
+}
+
+::selection {
+  background-color: var(--seal);
+  color: var(--ink);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Registration dot-matrix fill for architectural breathing voids */
+.dot-matrix {
+  background-image: radial-gradient(#c9c7c4 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+/* Circular letterpressed seal rotation */
+@keyframes seal-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.seal-orbit {
+  animation: seal-orbit 25s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seal-orbit {
+    animation: none;
+  }
+}
+
+/* Accessible modal dialog backdrop and scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgba(22, 24, 26, 0.42);
+  backdrop-filter: blur(3px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.scroll-panel {
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+
+/* Native details disclosure animation (progressive enhancement) */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+details::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+details:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  details::details-content {
+    transition: block-size 0.24s cubic-bezier(0.19, 1, 0.22, 1),
+      content-visibility 0.24s allow-discrete;
+  }
+}
+
+/* Brand-consistent native range slider */
+input[type="range"].annual-slider {
+  --slider-track-size: 4px;
+  --slider-thumb-size: 14px;
+  --slider-track-color: #d8d6d3;
+  --slider-fill-color: #16181a;
+  --slider-thumb-color: #16181a;
+  --slider-progress: calc(
+    progress(var(--control-value, 50), var(--attr-min, 0), var(--attr-max, 100)) * 100%
+  );
+
+  appearance: none;
+  inline-size: 100%;
+  block-size: 24px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+@supports not (opacity: progress(1, 0, 100)) {
+  input[type="range"].annual-slider {
+    --slider-progress: calc(
+      (var(--control-value, 50) - var(--attr-min, 0)) /
+        max(1, (var(--attr-max, 100) - var(--attr-min, 0))) * 100%
+    );
+  }
+}
+
+input[type="range"].annual-slider::-webkit-slider-runnable-track {
+  block-size: var(--slider-track-size);
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(
+    to right,
+    var(--slider-fill-color) var(--slider-progress),
+    var(--slider-track-color) var(--slider-progress)
+  );
+}
+
+input[type="range"].annual-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  margin-block-start: calc(
+    (var(--slider-track-size) - var(--slider-thumb-size)) / 2
+  );
+  border: 1px solid #ffffff;
+  border-radius: 0;
+  background: var(--slider-thumb-color);
+  transition: transform 0.12s ease;
+}
+
+input[type="range"].annual-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.12);
+}
+
+input[type="range"].annual-slider::-moz-range-track {
+  block-size: var(--slider-track-size);
+  border: 0;
+  border-radius: 0;
+  background: var(--slider-track-color);
+}
+
+input[type="range"].annual-slider::-moz-range-progress {
+  block-size: var(--slider-track-size);
+  border-radius: 0;
+  background: var(--slider-fill-color);
+}
+
+input[type="range"].annual-slider::-moz-range-thumb {
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  border: 1px solid #ffffff;
+  border-radius: 0;
+  background: var(--slider-thumb-color);
+}
+
+input[type="range"].annual-slider:focus-visible {
+  outline: 2px solid #16181a;
+  outline-offset: 4px;
+}

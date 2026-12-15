@@ -1,31 +1,21 @@
 import { NextResponse } from "next/server";
-import { getDbPool, isDbConfigured } from "@/lib/db";
+import { isDbConfigured } from "@/lib/db";
 import { isGeminiConfigured } from "@/lib/gemini";
+import { getStorageState } from "@/lib/store";
 
 export async function GET() {
-  let dbStatus: "connected" | "unconfigured" | "error" = "unconfigured";
-  let dbError: string | undefined;
+  let dbStatus: "connected" | "unconfigured" | "fallback" = "unconfigured";
 
   if (isDbConfigured()) {
-    try {
-      const pool = await getDbPool();
-      await pool.request().query("SELECT 1 AS ok");
-      dbStatus = "connected";
-    } catch (err) {
-      dbStatus = "error";
-      dbError = err instanceof Error ? err.message : "Unknown database error";
-    }
+    const state = await getStorageState();
+    dbStatus = state === "connected" ? "connected" : "fallback";
   }
 
-  return NextResponse.json(
-    {
-      status: dbStatus === "error" ? "degraded" : "ok",
-      service: "adaptive-feed",
-      database: dbStatus,
-      geminiConfigured: isGeminiConfigured(),
-      ...(dbError ? { dbError } : {}),
-      timestamp: new Date().toISOString(),
-    },
-    { status: dbStatus === "error" ? 503 : 200 }
-  );
+  return NextResponse.json({
+    status: "ok",
+    service: "adaptive-feed",
+    database: dbStatus,
+    geminiConfigured: isGeminiConfigured(),
+    timestamp: new Date().toISOString(),
+  });
 }
