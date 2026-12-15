@@ -13,6 +13,14 @@ interface PersonaRailProps {
   onResetUser: () => void;
 }
 
+function getShortStoryLabel(name: string): string {
+  const parts = name.trim().split(/\s+/);
+  if (parts.length >= 2 && (parts[0] === "Dr." || parts[0] === "New")) {
+    return parts[0] === "Dr." ? `${parts[0]} ${parts[1]}` : parts[1];
+  }
+  return parts[0] ?? name;
+}
+
 export function PersonaRail({
   users,
   selectedUserId,
@@ -29,22 +37,22 @@ export function PersonaRail({
       className="border-b border-[#C9C7C4] bg-[#F5F4F6] lg:border-r lg:border-b-0"
     >
       {/* Mobile & Tablet: Instagram Stories Horizontal Strip */}
-      <div className="px-4 py-3.5 lg:hidden">
-        <div className="mb-2.5 flex items-center justify-between">
-          <h2 className="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-[#4A4D52]">
+      <div className="px-4 py-2.5 lg:hidden">
+        <div className="mb-2 flex items-center justify-between">
+          <h2 className="font-mono text-[10px] font-medium uppercase tracking-[0.14em] text-[#4A4D52]">
             Persona Stories
           </h2>
           <button
             type="button"
             onClick={onOpenCreateUser}
-            className="inline-flex items-center gap-1 border border-[#16181A] bg-[#16181A] px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-[#FFFFFF] hover:bg-[#2B2E31]"
+            className="inline-flex items-center gap-1 border border-[#16181A] bg-[#16181A] px-2 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-[#FFFFFF] hover:bg-[#2B2E31]"
           >
             <Plus className="size-3" aria-hidden="true" />
             New User
           </button>
         </div>
 
-        <div className="flex items-start gap-3.5 overflow-x-auto pb-1">
+        <div className="flex items-start gap-3 overflow-x-auto pb-0.5">
           {users.map((user) => {
             const isSelected = user.id === selectedUserId;
             const primaryTopic = user.explicitInterests[0];
@@ -62,17 +70,17 @@ export function PersonaRail({
                 type="button"
                 onClick={() => onSelectUser(user.id)}
                 aria-pressed={isSelected}
-                className="group flex shrink-0 flex-col items-center gap-1.5 text-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#16181A]"
+                className="group flex shrink-0 flex-col items-center gap-1 text-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#16181A]"
               >
                 <span
-                  className={`flex size-14 items-center justify-center rounded-full border p-[2px] transition-transform duration-150 group-hover:scale-105 ${
+                  className={`flex size-11 items-center justify-center rounded-full border p-[2px] transition-transform duration-150 group-hover:scale-105 ${
                     isSelected
                       ? "border-[#16181A] bg-[#DCDDF3]"
                       : "border-[#C9C7C4] bg-[#FFFFFF]"
                   }`}
                 >
                   <span
-                    className={`flex size-full items-center justify-center rounded-full font-mono text-xs font-bold ${
+                    className={`flex size-full items-center justify-center rounded-full font-mono text-[11px] font-bold ${
                       isSelected
                         ? "bg-[#16181A] text-[#FFFFFF]"
                         : "bg-[#F5F4F6] text-[#16181A]"
@@ -82,22 +90,22 @@ export function PersonaRail({
                   </span>
                 </span>
                 <span
-                  className={`max-w-[74px] truncate text-xs ${
+                  className={`max-w-[72px] truncate text-[11px] ${
                     isSelected
                       ? "font-semibold text-[#16181A]"
                       : "font-normal text-[#4A4D52]"
                   }`}
                 >
-                  {user.name.split(" ")[0]}
+                  {getShortStoryLabel(user.name)}
                 </span>
                 <span
-                  className={`border px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-[0.1em] ${
+                  className={`border px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-[0.08em] ${
                     visual
                       ? visual.badgeClass
                       : "border-[#B45309]/35 bg-[#FEF3C7]/75 text-[#78350F]"
                   }`}
                 >
-                  {primaryTopic ?? "cold-start"}
+                  {primaryTopic ?? "cold"}
                 </span>
               </button>
             );

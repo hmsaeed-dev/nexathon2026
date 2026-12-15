@@ -104,15 +104,15 @@ export function PlateCard({
             <defs>
               <path
                 id={sealTextId}
-                d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0"
+                d="M 50, 50 m -32, 0 a 32,32 0 1,1 64,0 a 32,32 0 1,1 -64,0"
               />
             </defs>
             <circle cx="50" cy="50" r="46" fill="#DCDDF3" stroke="#C9C7C4" strokeWidth="1" />
             <text
               fill="#16181A"
-              fontSize="9.5"
+              fontSize="7.6"
               fontFamily="var(--font-mono)"
-              letterSpacing="2.4"
+              letterSpacing="1.8"
             >
               <textPath href={`#${sealTextId}`}>
                 {isPopularityMode
@@ -128,7 +128,7 @@ export function PlateCard({
       )}
 
       {/* Instagram-Style Post Header */}
-      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-[#C9C7C4] px-5 py-3.5">
+      <header className="flex items-start justify-between gap-2.5 border-b border-[#C9C7C4] px-4 py-3 sm:items-center sm:px-5 sm:py-3.5">
         <div className="flex min-w-0 items-center gap-3">
           <div
             className="flex size-9 shrink-0 items-center justify-center rounded-full border border-[#16181A] bg-[#F5F4F6] font-mono text-xs font-bold text-[#16181A]"
@@ -215,10 +215,10 @@ export function PlateCard({
           </div>
         )}
 
-        <div className="flex items-center justify-between gap-2 border-b border-[#C9C7C4]/80 pb-2.5 font-mono text-[10px] uppercase tracking-[0.12em] text-[#4A4D52]">
-          <span>PLATE ID {post.id}</span>
-          <span className="tabular-nums">
-            POPULARITY {Math.round(post.popularityScore * 100)}% · QUALITY{" "}
+        <div className="flex items-center justify-between gap-2 border-b border-[#C9C7C4]/80 pb-2 font-mono text-[10px] uppercase tracking-[0.1em] text-[#4A4D52]">
+          <span className="whitespace-nowrap">ID {post.id}</span>
+          <span className="whitespace-nowrap tabular-nums">
+            POP {Math.round(post.popularityScore * 100)}% · QUAL{" "}
             {Math.round(post.qualityScore * 100)}%
           </span>
         </div>

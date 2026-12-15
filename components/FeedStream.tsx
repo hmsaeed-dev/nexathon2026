@@ -61,13 +61,13 @@ export function FeedStream({
   return (
     <section
       aria-label="Personalized Editorial Feed"
-      className="bg-[#EEF3EF] px-4 py-6 sm:px-8 lg:px-10"
+      className="min-w-0 bg-[#EEF3EF] px-3.5 py-3.5 sm:px-8 sm:py-6 lg:px-10"
     >
-      <div className="mx-auto max-w-[660px] space-y-6">
+      <div className="mx-auto w-full min-w-0 max-w-[660px] space-y-3.5 sm:space-y-6">
         {/* Adaptation Brief Strip */}
-        <div className="border border-[#C9C7C4] bg-[#FFFFFF] px-4 py-3.5">
-          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#C9C7C4] pb-2">
-            <span className="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#16181A]">
+        <div className="border border-[#C9C7C4] bg-[#FFFFFF] px-3.5 py-2.5 sm:px-4 sm:py-3.5">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#C9C7C4] pb-1.5 sm:pb-2">
+            <span className="inline-flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-[#16181A] sm:text-[11px]">
               <Sparkles className="size-3.5 text-[#16181A]" aria-hidden="true" />
               {viewMode === "popularity"
                 ? "Popularity Baseline Comparison"
@@ -79,7 +79,7 @@ export function FeedStream({
               {visiblePosts.length} OF {posts.length} PLATES
             </span>
           </div>
-          <p className="mt-2.5 text-sm leading-relaxed text-[#27272A]">
+          <p className="mt-2 text-xs leading-relaxed text-[#27272A] sm:mt-2.5 sm:text-sm">
             {viewMode === "popularity"
               ? "Showing unpersonalized global popularity order (Pop #1 first). Switch back to For You to inspect how explicit weights, activity decay, and diversity rerank this stream."
               : adaptationSummary}
@@ -90,13 +90,13 @@ export function FeedStream({
         <div
           role="group"
           aria-label="Filter feed by topic"
-          className="flex flex-wrap items-center gap-1.5"
+          className="flex flex-nowrap items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:overflow-visible"
         >
           <button
             type="button"
             onClick={() => setTopicFilter("all")}
             aria-pressed={topicFilter === "all"}
-            className={`border px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#16181A] ${
+            className={`shrink-0 border px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#16181A] ${
               topicFilter === "all"
                 ? "border-[#16181A] bg-[#16181A] text-[#FFFFFF]"
                 : "border-[#C9C7C4] bg-[#FFFFFF] text-[#4A4D52] hover:border-[#16181A] hover:text-[#16181A]"
@@ -113,7 +113,7 @@ export function FeedStream({
                 type="button"
                 onClick={() => setTopicFilter(active ? "all" : topic)}
                 aria-pressed={active}
-                className={`border px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#16181A] ${
+                className={`shrink-0 border px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#16181A] ${
                   active
                     ? "border-[#16181A] bg-[#16181A] text-[#FFFFFF]"
                     : "border-[#C9C7C4] bg-[#FFFFFF] text-[#4A4D52] hover:border-[#16181A] hover:text-[#16181A]"

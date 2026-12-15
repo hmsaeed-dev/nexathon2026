@@ -200,7 +200,7 @@ export function PulseWorkspace({ initialData }: PulseWorkspaceProps) {
         </div>
       )}
 
-      <div className="mx-auto grid max-w-[1480px] lg:grid-cols-[290px_1fr_360px]">
+      <div className="mx-auto grid max-w-[1480px] grid-cols-1 lg:grid-cols-[312px_minmax(0,1fr)_360px]">
         <PersonaRail
           users={users}
           selectedUserId={data.user.id}
@@ -212,7 +212,7 @@ export function PulseWorkspace({ initialData }: PulseWorkspaceProps) {
 
         <main
           className={
-            mobilePane === "feed" ? "block" : "hidden lg:block"
+            mobilePane === "feed" ? "block min-w-0" : "hidden min-w-0 lg:block"
           }
         >
           <FeedStream
