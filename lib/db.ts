@@ -29,4 +29,5 @@ export async function getDbPool(): Promise<sql.ConnectionPool> {
   return globalThis.__mssqlPoolPromise;
 }
 
+export type ConnectionPool = sql.ConnectionPool;
 export { sql };

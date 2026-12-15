@@ -1,0 +1,599 @@
+{
+  "articles": [
+    {
+      "id": "N45436",
+      "title": "Walmart Slashes Prices on Last-Generation iPads",
+      "summary": "Apple's new iPad releases bring big deals on last year's models.",
+      "primaryTopic": "technology",
+      "mindCategory": "news",
+      "subcategory": "scienceandtechnology",
+      "tags": [
+        "scienceandtechnology",
+        "ipad",
+        "walmart",
+        "apple-inc."
+      ],
+      "url": "https://assets.msn.com/labs/mind/AABmf2I.html"
+    },
+    {
+      "id": "N51947",
+      "title": "How to record your screen on Windows, macOS, iOS or Android",
+      "summary": "The easiest way to record what's happening on your screen, whichever device you're using.",
+      "primaryTopic": "technology",
+      "mindCategory": "news",
+      "subcategory": "scienceandtechnology",
+      "tags": [
+        "scienceandtechnology",
+        "microsoft-windows",
+        "android-(operating-system)"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AADlomf.html"
+    },
+    {
+      "id": "N35373",
+      "title": "New iPad Pro 2019 release date, price, news and leaks",
+      "summary": "Apple is likely gearing up to release a new series of iPad Pro tablets, so this is what we know and what we want to see.",
+      "primaryTopic": "technology",
+      "mindCategory": "news",
+      "subcategory": "scienceandtechnology",
+      "tags": [
+        "scienceandtechnology",
+        "ipad-pro",
+        "apple-inc."
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAGZjoR.html"
+    },
+    {
+      "id": "N127985",
+      "title": "Netflix hackers: Why they steal passwords",
+      "summary": "Netflix accounts don't really offer the selling potential stolen Facebook accounts do, but they still tempt a subset of hackers.",
+      "primaryTopic": "technology",
+      "mindCategory": "news",
+      "subcategory": "scienceandtechnology",
+      "tags": [
+        "scienceandtechnology",
+        "netflix",
+        "facebook"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAGBXF6.html"
+    },
+    {
+      "id": "N117941",
+      "title": "The $400 JBL Link 500 smart speaker is on sale for $150",
+      "summary": "Equipped with Bluetooth, Wi-Fi, Chromecast and Google Assistant, it's powerful enough for even your largest rooms.",
+      "primaryTopic": "technology",
+      "mindCategory": "news",
+      "subcategory": "scienceandtechnology",
+      "tags": [
+        "scienceandtechnology",
+        "google-assistant",
+        "chromecast",
+        "bluetooth"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJwfTh.html"
+    },
+    {
+      "id": "N13998",
+      "title": "watchOS 6.1 update release date, compatibility, news and features",
+      "summary": "watchOS 6.1 is out now, and here's everything you need to know about features and Apple Watch compatibility for the update.",
+      "primaryTopic": "technology",
+      "mindCategory": "news",
+      "subcategory": "scienceandtechnology",
+      "tags": [
+        "scienceandtechnology",
+        "apple-watch"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AACkOok.html"
+    },
+    {
+      "id": "N93187",
+      "title": "The Cost of Trump's Aid Freeze in the Trenches of Ukraine's War",
+      "summary": "Lt. Ivan Molchanets peeked over a parapet of sand bags at the front line of the war in Ukraine. Next to him was an empty helmet propped up to trick snipers, already perforated with multiple holes.",
+      "primaryTopic": "news",
+      "mindCategory": "news",
+      "subcategory": "world",
+      "tags": [
+        "world",
+        "ukraine"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJgNsz.html"
+    },
+    {
+      "id": "N40259",
+      "title": "Chile: Three die in supermarket fire amid protests",
+      "summary": "Three people have died in a supermarket fire as angry protests in Chile entered their seventh day, the mayor of capital city Santiago said on Sunday.",
+      "primaryTopic": "news",
+      "mindCategory": "news",
+      "subcategory": "world",
+      "tags": [
+        "world",
+        "chile",
+        "santiago"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJ43pw.html"
+    },
+    {
+      "id": "N21935",
+      "title": "Elijah Cummings to lie in state at US Capitol Thursday",
+      "summary": "Cummings, a Democrat whose district included sections of Baltimore, died last week at age 68 from complications related to longstanding 15 issues.",
+      "primaryTopic": "news",
+      "mindCategory": "news",
+      "subcategory": "politics",
+      "tags": [
+        "politics",
+        "elijah-cummings",
+        "united-states-capitol",
+        "baltimore"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJgNxm.html"
+    },
+    {
+      "id": "N81055",
+      "title": "Trump's Trustbusters Bring Microsoft Lessons to Big Tech Fight",
+      "summary": "DOJ's Makan Delrahim and the FTC's Joe Simons have agreed to divide Google, Facebook, Amazon, and Apple between them.",
+      "primaryTopic": "news",
+      "mindCategory": "news",
+      "subcategory": "business",
+      "tags": [
+        "business",
+        "big-four-tech-companies",
+        "donald-trump",
+        "makan-delrahim"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AACI1SK.html"
+    },
+    {
+      "id": "N57904",
+      "title": "Without help from US, UN climate fund struggles to meet goal",
+      "summary": "Rich countries gathered Thursday in France to discuss replenishing an international fund that is meant to help poor nations tackle climate change, but which is falling short of its targets because the U.S. has stopped contributing.",
+      "primaryTopic": "news",
+      "mindCategory": "news",
+      "subcategory": "world",
+      "tags": [
+        "world",
+        "united-nations",
+        "france"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJgO34.html"
+    },
+    {
+      "id": "N35617",
+      "title": "The 25 most desirable places to live in the US in 2019",
+      "summary": "Check out where U.S. residents would live if they could.",
+      "primaryTopic": "finance",
+      "mindCategory": "finance",
+      "subcategory": "-real-estate",
+      "tags": [
+        "-real-estate",
+        "united-states"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AABvlID.html"
+    },
+    {
+      "id": "N13286",
+      "title": "Low Income Seniors At Risk Of Homelessness In Novato",
+      "summary": "More than 100 low income senior citizens living in affordable housing in Novato are worried they're being priced out.",
+      "primaryTopic": "finance",
+      "mindCategory": "finance",
+      "subcategory": "finance",
+      "tags": [
+        "finance",
+        "novato,-california"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJgOFd.html"
+    },
+    {
+      "id": "N66386",
+      "title": "Best places to retire on the East Coast",
+      "summary": "This story looks at the 50 best places to retire on the East Coast. Along with analyzing data including population, age, income, household values, and rent, Stacker provides a glimpse at key facts about the area as well as things to do.",
+      "primaryTopic": "finance",
+      "mindCategory": "finance",
+      "subcategory": "-retirement",
+      "tags": [
+        "-retirement",
+        "east-coast-of-the-united-states"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AABvvNc.html"
+    },
+    {
+      "id": "N11163",
+      "title": "Take heart, millennials: Investing is within your reach",
+      "summary": "7 headlines might lead you to believe that millennials are striking out on a growing list of financial accomplishments.",
+      "primaryTopic": "finance",
+      "mindCategory": "finance",
+      "subcategory": "-saving-investing",
+      "tags": [
+        "-saving-investing"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAEmGBr.html"
+    },
+    {
+      "id": "N121478",
+      "title": "Don't Be Like These Celebrities Convicted of Tax Evasion",
+      "summary": "These celebs were in hot water with the taxman.",
+      "primaryTopic": "finance",
+      "mindCategory": "finance",
+      "subcategory": "-taxes",
+      "tags": [
+        "-taxes",
+        "tax-evasion"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAEGGF9.html"
+    },
+    {
+      "id": "N33671",
+      "title": "More store closings coming: The list of retailers closing locations in 2019",
+      "summary": "More than 10 months into 2019, more than 8,600 stores are slated to close and more closings are expected. Is your favorite store closing?",
+      "primaryTopic": "finance",
+      "mindCategory": "finance",
+      "subcategory": "-companies",
+      "tags": [
+        "-companies"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AADN84N.html"
+    },
+    {
+      "id": "N124534",
+      "title": "Should NFL be able to fine players for criticizing officiating?",
+      "summary": "Several fines came down against NFL players for criticizing officiating this week. It's a very bad look for the league.",
+      "primaryTopic": "sports",
+      "mindCategory": "sports",
+      "subcategory": "football_nfl",
+      "tags": [
+        "football_nfl",
+        "national-football-league"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJ4lap.html"
+    },
+    {
+      "id": "N117551",
+      "title": "Rye football wins 2019 rendition of The Game, clobbers Harrison",
+      "summary": "After going into halftime tied, the Garnets regrouped and made a resounding second-half statement in The Game.",
+      "primaryTopic": "sports",
+      "mindCategory": "sports",
+      "subcategory": "football_nfl",
+      "tags": [
+        "football_nfl"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAIGv0N.html"
+    },
+    {
+      "id": "N108072",
+      "title": "Swanson Suspended Indefinitely For Broken Hand",
+      "summary": "UFC Fight Night 161 medical suspensions bench Cub Swanson indefinitely following his unanimous decision victory over Kron Gracie last weekend in Tampa.",
+      "primaryTopic": "sports",
+      "mindCategory": "sports",
+      "subcategory": "mma",
+      "tags": [
+        "mma",
+        "cub-swanson",
+        "hand",
+        "kron-gracie"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAISxTL.html"
+    },
+    {
+      "id": "N96395",
+      "title": "LA rivalry takes on new meaning for fans as Lakers, Clippers in hunt for NBA championship",
+      "summary": "NBA Finals MVP Kawhi Leonard and other Clippers say they are used to taunts and booing from Lakers fans, who are \"like a religion\" in Tinseltown.",
+      "primaryTopic": "sports",
+      "mindCategory": "sports",
+      "subcategory": "basketball_nba",
+      "tags": [
+        "basketball_nba",
+        "los-angeles-clippers",
+        "national-basketball-association",
+        "kawhi-leonard"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJaBQj.html"
+    },
+    {
+      "id": "N81976",
+      "title": "Phil Fulmer blasts NCAA after key Tennessee freshman denied eligibility",
+      "summary": "Uros Plavsic, a redshirt freshman who transferred from Arizona State after a coaching change, will not be allowed to suit up for the Vols this season.",
+      "primaryTopic": "sports",
+      "mindCategory": "sports",
+      "subcategory": "basketball_ncaa",
+      "tags": [
+        "basketball_ncaa",
+        "phillip-fulmer",
+        "national-collegiate-athletic-association"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJJZo7.html"
+    },
+    {
+      "id": "N24595",
+      "title": "Randall's Rant: Is Tiger already the GOAT without 18 majors?",
+      "summary": "We may never understand what Tiger Woods has gone through off the golf course, but even so, does that make him the GOAT without 18 majors?",
+      "primaryTopic": "sports",
+      "mindCategory": "sports",
+      "subcategory": "golf",
+      "tags": [
+        "golf",
+        "tiger-woods"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJwfU7.html"
+    },
+    {
+      "id": "N23144",
+      "title": "50 Worst Habits For Belly Fat",
+      "summary": "These seemingly harmless habits are holding you back and keeping you from shedding that unwanted belly fat for good.",
+      "primaryTopic": "health",
+      "mindCategory": "health",
+      "subcategory": "weightloss",
+      "tags": [
+        "weightloss",
+        "adipose-tissue"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAB19MK.html"
+    },
+    {
+      "id": "N99744",
+      "title": "How to Get Rid of Skin Tags, According to a Dermatologist",
+      "summary": "They seem harmless, but there's a very good reason you shouldn't ignore them. The post How to Get Rid of Skin Tags, According to a Dermatologist appeared first on Reader's Digest.",
+      "primaryTopic": "health",
+      "mindCategory": "health",
+      "subcategory": "medical",
+      "tags": [
+        "medical",
+        "skin-tag",
+        "dermatology",
+        "reader's-digest"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAAKEkt.html"
+    },
+    {
+      "id": "N17957",
+      "title": "This Guy Altered His Diet and Training to Drop 65 Pounds and Pack on Muscle",
+      "summary": "Take Brandon Reid's advice: \"Don't worry what other people think. Even the smallest or fattest guy in the gym is lapping the guy at home on the couch.\"",
+      "primaryTopic": "health",
+      "mindCategory": "health",
+      "subcategory": "weightloss",
+      "tags": [
+        "weightloss"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAGBR44.html"
+    },
+    {
+      "id": "N54460",
+      "title": "25 Biggest Grocery Store Mistakes Making You Gain Weight",
+      "summary": "From picking up free goodies to navigating the wrong aisles, these grocery shopping mistakes could be one of the sneaky reasons you're gaining weight.",
+      "primaryTopic": "health",
+      "mindCategory": "health",
+      "subcategory": "nutrition",
+      "tags": [
+        "nutrition",
+        "weight-gain"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AABqkFQ.html"
+    },
+    {
+      "id": "N79856",
+      "title": "Instagram Filters with Plastic Surgery-Inspired Effects Could Soon Disappear",
+      "summary": "In an effort to combat some of the negative mental impacts caused by social media, the company announced it is removing all of its filters that give a plastic surgery-like effect.",
+      "primaryTopic": "health",
+      "mindCategory": "health",
+      "subcategory": "wellness",
+      "tags": [
+        "wellness",
+        "instagram"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJaBOM.html"
+    },
+    {
+      "id": "N72751",
+      "title": "Michigan apple recall: Nearly 2,300 crates could be contaminated with listeria",
+      "summary": "A Michigan produce company has recalled nearly 2,300 cases of fresh apples that could be contaminated with listeria.",
+      "primaryTopic": "health",
+      "mindCategory": "health",
+      "subcategory": "-7",
+      "tags": [
+        "-7",
+        "michigan"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJwfO8.html"
+    },
+    {
+      "id": "N10616",
+      "title": "Newark Liberty Airport's Terminal One a $2.7 billion 'transformative' project",
+      "summary": "The project, which is the bi-state agency's single-largest investment in the state, is projected to be completed in 2022.",
+      "primaryTopic": "travel",
+      "mindCategory": "travel",
+      "subcategory": "article",
+      "tags": [
+        "article",
+        "newark-liberty-international-airport"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJfTqo.html"
+    },
+    {
+      "id": "N73263",
+      "title": "Tim Burton's Original Art Is on Display at the Neon Museum in Las Vegas",
+      "summary": "A rare retrospective dedicated to the filmmaker's eccentric style marks the first time in nearly a decade that his artworks have been on display in the United States.",
+      "primaryTopic": "travel",
+      "mindCategory": "travel",
+      "subcategory": "travel",
+      "tags": [
+        "travel",
+        "tim-burton",
+        "neon-museum",
+        "las-vegas"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAEmAHg.html"
+    },
+    {
+      "id": "N112099",
+      "title": "Delay in crane demolition leaves some disappointed",
+      "summary": "Saturday's scheduled implosion was delayed until Sunday.",
+      "primaryTopic": "travel",
+      "mindCategory": "travel",
+      "subcategory": "article",
+      "tags": [
+        "article"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAJ4lra.html"
+    },
+    {
+      "id": "N74162",
+      "title": "12 family-friendly things to do in October 2019 in WNC",
+      "summary": "October is a whirlwind of festivals, food and fun in the Asheville area. Here are suggestions for each weekend.",
+      "primaryTopic": "travel",
+      "mindCategory": "travel",
+      "subcategory": "article",
+      "tags": [
+        "article",
+        "asheville,-north-carolina"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAI3F30.html"
+    },
+    {
+      "id": "N1624",
+      "title": "How one family's love of beer leads to Phoenix's newest brewery, Front Pourch",
+      "summary": "Front Pourch Brewing is now open in north Phoenix. The family-owned business has 5 beers on tap for Labor Day weekend including a pale ale and blond.",
+      "primaryTopic": "travel",
+      "mindCategory": "travel",
+      "subcategory": "article",
+      "tags": [
+        "article",
+        "phoenix,-arizona",
+        "pale-ale",
+        "labor-day"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAGC5aS.html"
+    },
+    {
+      "id": "N46520",
+      "title": "This Roasted Squash Panzanella Is the Perfect Way to Start This Year's Christmas Dinner",
+      "summary": "Introducing the perfect way to balance out your sugar cookie obsession.",
+      "primaryTopic": "foodanddrink",
+      "mindCategory": "foodanddrink",
+      "subcategory": "recipes",
+      "tags": [
+        "recipes",
+        "christmas"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAAAPoj.html"
+    },
+    {
+      "id": "N77625",
+      "title": "How to Prep Your Entire Thanksgiving Meal in Advance",
+      "summary": "Cooking a Thanksgiving feast is stressful, but it doesn't have to be! We asked a professional chef how to prep your meal in advance so you can spend less time cooking on the big day.",
+      "primaryTopic": "foodanddrink",
+      "mindCategory": "foodanddrink",
+      "subcategory": "tipsandtricks",
+      "tags": [
+        "tipsandtricks",
+        "thanksgiving"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAHYLIk.html"
+    },
+    {
+      "id": "N113284",
+      "title": "Easy Last-Minute Appetizers, From Pasta Chips to Churro Almonds",
+      "summary": "Procrastination happens to the best of us   but these easy apps got your back.",
+      "primaryTopic": "foodanddrink",
+      "mindCategory": "foodanddrink",
+      "subcategory": "quickandeasy",
+      "tags": [
+        "quickandeasy",
+        "last-minute-goal",
+        "hors-d'oeuvre"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAAASQL.html"
+    },
+    {
+      "id": "N67829",
+      "title": "Nashville restaurants: Ms. Cheap rounds up lunch deals for $10 or less",
+      "summary": "Ms. Cheap rounds up Nashville restaurant lunch deals with good food, good prices   and, in most cases, free parking.",
+      "primaryTopic": "foodanddrink",
+      "mindCategory": "foodanddrink",
+      "subcategory": "trends",
+      "tags": [
+        "trends",
+        "nashville,-tennessee"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AABDPUi.html"
+    },
+    {
+      "id": "N5219",
+      "title": "25 Last-Minute Ideas That Will Absolutely Save Your Holiday Dinner",
+      "summary": "These last-minute ideas will make you excited for the (sometimes-stressful) holiday. The post 25 Last-Minute Ideas That Will Absolutely Save Your Holidays appeared first on Taste of Home.",
+      "primaryTopic": "foodanddrink",
+      "mindCategory": "foodanddrink",
+      "subcategory": "recipes",
+      "tags": [
+        "recipes",
+        "christmas-and-holiday-season",
+        "25-(adele-album)",
+        "taste-of-home"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAHYMgP.html"
+    },
+    {
+      "id": "N30547",
+      "title": "Trying to Make a Ram 3500 as Quick as a Viper Requires Some Disassembly",
+      "summary": "The 2019 Ram 3500's new Cummins diesel has 1000 lb-ft of torque. We put it to work on the drag strip.",
+      "primaryTopic": "autos",
+      "mindCategory": "autos",
+      "subcategory": "enthusiasts",
+      "tags": [
+        "enthusiasts",
+        "ram-pickup",
+        "cummins"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AADKhPQ.html"
+    },
+    {
+      "id": "N42639",
+      "title": "My Corvette Moment? When I Took the Mighty ZR1 All the Way to 200 MPH",
+      "summary": "The Big Picture: We take a look at our most memorable Corvette moment so far",
+      "primaryTopic": "autos",
+      "mindCategory": "autos",
+      "subcategory": "autos",
+      "tags": [
+        "autos"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAEvtb9.html"
+    },
+    {
+      "id": "N50737",
+      "title": "Is This The 2021 GMC Yukon Denali?",
+      "summary": "A Motor1.com reader sent this to us, and it sure looks legit.",
+      "primaryTopic": "autos",
+      "mindCategory": "autos",
+      "subcategory": "suvs",
+      "tags": [
+        "suvs",
+        "chevrolet-tahoe",
+        "motorsport-network"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAGZhlc.html"
+    },
+    {
+      "id": "N108378",
+      "title": "How Hyundai's New, More Fuel-Efficient Engine Tech Called CVVD Works",
+      "summary": "Hyundai just figured out continuously variable valve duration; it's the next step in valve-timing tech and will be a leap forward in efficiency.",
+      "primaryTopic": "autos",
+      "mindCategory": "autos",
+      "subcategory": "enthusiasts",
+      "tags": [
+        "enthusiasts"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AADOeBD.html"
+    },
+    {
+      "id": "N78823",
+      "title": "Ford Bronco Test Mule Spotted Flexing Its Muscles in Australia",
+      "summary": "It still won't be offered in the Land Down Under, however.",
+      "primaryTopic": "autos",
+      "mindCategory": "autos",
+      "subcategory": "autos",
+      "tags": [
+        "autos",
+        "ford-bronco",
+        "australia"
+      ],
+      "url": "https://assets.msn.com/labs/mind/AAGBWeL.html"
+    }
+  ]
+}

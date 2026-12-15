@@ -1,4 +1,4 @@
-import type { Interaction, InteractionAction, UserProfile } from "@/types";
+import type { Interaction, InteractionAction, UserProfile } from "../types/index.ts";
 
 export const ACTION_SIGNAL_WEIGHTS: Record<InteractionAction, number> = {
   bookmark: 1.5,
